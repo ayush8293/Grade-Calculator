@@ -1,0 +1,157 @@
+STUDENT GRADE CALCULATOR - TEST CASES
+=====================================
+
+Project : Student Grade Calculator (Week 2)
+File    : grade_calculator.py
+Author  : Ayush Singh
+
+
+--- A. STANDARD & BOUNDARY GRADE CASES ---
+
+1. Sample Case (Grade B)
+   Input Name   : Priya
+   Input Marks  : 85
+   Expected     :
+     📊 RESULT FOR PRIYA:
+     Marks: 85/100
+     Grade: B
+     Message: Very Good! Keep it up! 👍
+
+2. Grade A - Upper Boundary
+   Input Name   : Rohan
+   Input Marks  : 100
+   Expected     :
+     📊 RESULT FOR ROHAN:
+     Marks: 100/100
+     Grade: A
+     Message: Outstanding work! Keep aiming high! 🌟
+
+3. Grade A - Lower Boundary
+   Input Name   : Ananya
+   Input Marks  : 90
+   Expected     :
+     📊 RESULT FOR ANANYA:
+     Marks: 90/100
+     Grade: A
+     Message: Outstanding work! Keep aiming high! 🌟
+
+4. Grade B - Decimal Below A Threshold
+   Input Name   : Kabir
+   Input Marks  : 89.5
+   Expected     :
+     📊 RESULT FOR KABIR:
+     Marks: 89.5/100
+     Grade: B
+     Message: Very Good! Keep it up! 👍
+
+5. Grade B - Lower Boundary
+   Input Name   : Meera
+   Input Marks  : 80
+   Expected     :
+     📊 RESULT FOR MEERA:
+     Marks: 80/100
+     Grade: B
+     Message: Very Good! Keep it up! 👍
+
+6. Grade C - Upper Boundary
+   Input Name   : Arjun
+   Input Marks  : 79
+   Expected     :
+     📊 RESULT FOR ARJUN:
+     Marks: 79/100
+     Grade: C
+     Message: Good job! You're on the right track — keep pushing! 💪
+
+7. Grade C - Lower Boundary
+   Input Name   : Sneha
+   Input Marks  : 70
+   Expected     :
+     📊 RESULT FOR SNEHA:
+     Marks: 70/100
+     Grade: C
+     Message: Good job! You're on the right track — keep pushing! 💪
+
+8. Grade D - Upper Boundary
+   Input Name   : Vikram
+   Input Marks  : 69
+   Expected     :
+     📊 RESULT FOR VIKRAM:
+     Marks: 69/100
+     Grade: D
+     Message: Nice effort! With a bit more practice, you can climb higher! 📚
+
+9. Grade D - Lower Boundary
+   Input Name   : Neha
+   Input Marks  : 60
+   Expected     :
+     📊 RESULT FOR NEHA:
+     Marks: 60/100
+     Grade: D
+     Message: Nice effort! With a bit more practice, you can climb higher! 📚
+
+10. Grade F - Upper Boundary
+    Input Name   : Dev
+    Input Marks  : 59
+    Expected     :
+      📊 RESULT FOR DEV:
+      Marks: 59/100
+      Grade: F
+      Message: Don't give up! Review the concepts and bounce back stronger! 🚀
+
+11. Grade F - Lower Boundary
+    Input Name   : Aarav
+    Input Marks  : 0
+    Expected     :
+      📊 RESULT FOR AARAV:
+      Marks: 0/100
+      Grade: F
+      Message: Don't give up! Review the concepts and bounce back stronger! 🚀
+
+
+--- B. FORMATTING & EDGE CASES ---
+
+12. Whitespace Trimming & Whole-Number Float Formatting
+    Input Name   : "  Priya  "
+    Input Marks  : 85.0
+    Expected     :
+      📊 RESULT FOR PRIYA:
+      Marks: 85/100
+      Grade: B
+      Message: Very Good! Keep it up! 👍
+
+
+--- C. INPUT VALIDATION & ERROR HANDLING ---
+
+13. Empty / Whitespace-Only Student Name
+    Input Name   : (blank or spaces only)
+    Expected     :
+      Invalid input: Student name cannot be empty. Please try again.
+      (Re-prompts until a non-empty name is entered)
+
+14. Negative Marks (Below Range)
+    Input Name   : Priya
+    Input Marks  : -5
+    Expected     :
+      Invalid input: Marks must be between 0 and 100. Please try again.
+      (Re-prompts until marks in 0-100 are entered)
+
+15. Marks Above 100 (Above Range)
+    Input Name   : Priya
+    Input Marks  : 105
+    Expected     :
+      Invalid input: Marks must be between 0 and 100. Please try again.
+      (Re-prompts until marks in 0-100 are entered)
+
+16. Non-Numeric Marks
+    Input Name   : Priya
+    Input Marks  : abc
+    Expected     :
+      Invalid input: Please enter a numeric value between 0 and 100.
+      (Re-prompts without crashing)
+
+17. Special Float Strings (nan / inf)
+    Input Name   : Priya
+    Input Marks  : nan (or inf)
+    Expected     :
+      Invalid input: Marks must be between 0 and 100. Please try again.
+      (Rejected by 0 <= marks <= 100 and re-prompts)
